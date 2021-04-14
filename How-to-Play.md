@@ -1,5 +1,6 @@
 ### Controls
 Movement:
+| Key   | Action |
 | ----- | ---- |
 | W     | Jump |
 | A     | Move left |
