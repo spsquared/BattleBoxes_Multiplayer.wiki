@@ -1,9 +1,7 @@
 # Welcome to BattleBoxes_Multiplayer!
 BattleBoxes, but it's multiplayer! Large maps and free-for-all playing!
 
-
 ***
-
 
 ### Installation
 I cannot distribute node.js as I do not own any rights to it, but visiting [their website](https://nodejs.org/) you can download the latest (not LTS) and install it with the default settings. From there [download the code](https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/archive/master.zip) and unzip it into any folder. Then simply double-click on the Start file (Start.bat or Start.sh) and the server is running!
