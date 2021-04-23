@@ -1,1 +1,1 @@
-[Home](https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/wiki)
+You can find a copy of most of the wiki in README.md
