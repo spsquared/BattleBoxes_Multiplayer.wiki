@@ -1,4 +1,7 @@
 ### [Back](https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/wiki)
+
+***
+
 | Version | Changes                      |
 | ------- | ---------------------------- |
 | 0.1.0   | <ul><li>Added menu with Start, Settings, Achievements, and Exit buttons</li><li>Added basic code for server to get the ID of a player</li><li>Implemented a login form, no accounts yet</li></ul> |
