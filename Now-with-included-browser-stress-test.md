@@ -1,5 +1,7 @@
 ## Browser stress-test
 
+# THIS IS NO LONGER AVAILABLE
+
 Running
 ``` js
 setInterval(function(){achievementtest()},1)
