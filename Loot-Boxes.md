@@ -22,4 +22,5 @@ For the special items, you have a chance of getting:
 * Golden Bullet
 * Super Bullets
 * Laser Bullets (secondary attack)
+* Smart Bullets (secondary attack)
 * Yeet Button (secondary attack)
