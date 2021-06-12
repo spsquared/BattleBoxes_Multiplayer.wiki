@@ -21,4 +21,4 @@ A loot box has the chances to drop:
 For the special items, you have a chance of getting:
 * Golden Bullet
 * Super Bullets
-* Yeet Button
+* Yeet Button (secondary attack)
