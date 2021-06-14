@@ -1,7 +1,7 @@
 ### [Back](https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/wiki)
 
 ***
-[To bottom](#bottom)
+<a href="#bottom" name="top">To Most Recent</a>
 
 | Version | Changes                      |
 | ------- | ---------------------------- |
@@ -40,4 +40,4 @@
 | 1.2.2 | <ul><li>Added secondary attacks (found in loot boxes)</li><li>Added golden, super, laser, and smart variants of bullets</li><li>Added "The Golden Bullet" achievement</li><li>Added "yeet" attack</li><li><a href="https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/issues/124" target="_blank">Fixed win screens on players who are not in game (Issue #124)</a></li><li><a href="https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/issues/120" target="_blank">Fixed instant win caused by un-reset scoreboards (Issue #120)</a></li><li><a href="https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/issues/126" target="_blank">Hid play again button on game join (Issue #126)</a></li><li><a href="https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/issues/125" target="_blank">Fixed two players winning (Issue #125)</a></li><li><a href="https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/issues/121" target="_blank">Fixed broken divs when in win screen (Issue #121)</a></li><li>Note: Pathfind bullets do not work</li></ul> |
 | 1.3.0 | <ul><li>Added "Rain" map by The-God-Coder</li><li>Added "The Labyrinth" map</li><li><a href="https://github.com/definitely-nobody-is-here/BattleBoxes_Multiplayer/issues/129" target="_blank">Cleared secondary attack each round (Issue #129)</a></li><li>Improved buff timeouts</li></ul> |
 
-<a name="bottom"></a>
+<a href="#top" name="bottom">Back to Top</a>
