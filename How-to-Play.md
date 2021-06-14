@@ -3,14 +3,15 @@
 ***
 
 ### Controls
-| Key   | Action |
-| ----- | ---- |
-| W     | Jump |
-| A     | Move left |
-| D     | Move right |
-| Click | Shoot |
-| Enter | Chat |
-| Esc   | Menu |
+| Key         | Action     |
+| ----------- | ---------- |
+| W           | Jump       |
+| A           | Move left  |
+| D           | Move right |
+| Left Click  | Shoot      |
+| Right Click | Secondary  |
+| Enter       | Chat       |
+| Esc         | Menu       |
 
 ***
 
