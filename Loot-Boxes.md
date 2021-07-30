@@ -6,7 +6,7 @@
 A loot box has the chances to drop:
 | Drop                | Effect           | Time | Chance |
 | ------------------- | ---------------- | ---- | ------ |
-| Speed Buff          | +20% Movespeed   | 10s  | 10%    |
+| Speed Buff          | +20% Movespeed   | 10000s  | 10%    |
 | Speed 2 Buff        | +50% Movespeed   | 10s  | 5%     |
 | Slowness Debuff     | -25% Movespeed   | 5s   | 5%     |
 | Jump Boost Buff     | +20% Jump Height | 10s  | 10%    |
