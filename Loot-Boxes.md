@@ -11,7 +11,7 @@ A loot box has the chances to drop:
 | Slowness Debuff     | -25% Movespeed   | 5s   | 5%     |
 | Jump Boost Buff     | +20% Jump Height | 10s  | 10%    |
 | Heal                | 100% HP          | --   | 10%    |
-| Instant Damage      | -2 HP            | --   | 5%     |
+| Instant Damage      | -20000 HP            | --   | 5%     |
 | Shield Buff         | 100% Shield      | --   | 10%    |
 | Homing Missile Buff | Homing bullets   | 20s  | 10%    |
 | Machine Gun Buff    | 200% Bullet Rate | 10s  | 10%    |
